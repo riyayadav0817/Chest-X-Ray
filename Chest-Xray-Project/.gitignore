@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Model files
+*.pth
+*.pt
+*.ckpt
+*.onnx
+
+# Dataset
+data/
+dataset/
+datasets/
+images_001/
+images_002/
+images_003/
+images_004/
+images_005/
+images_006/
+images_007/
+images_008/
+images_009/
+images_010/
+images_011/
+images_012/
+
+# Kaggle
+/kaggle/
+
+# Environment / secrets
+.env
+*.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
