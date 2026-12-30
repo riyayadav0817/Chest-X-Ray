@@ -234,15 +234,7 @@ Merge `dev` into `main` weekly, once the pipeline runs end to end.
 
 ---
 
-## References
 
-- VinDr-CXR: https://www.physionet.org/content/vindr-cxr/ (paper: arXiv 2012.15029)
-- Grad-CAM++: https://arxiv.org/abs/1710.11063
-- Grad-CAM: arXiv 1610.02391
-- DenseNet: arXiv 1608.06993
-- ResNet: arXiv 1512.03385
-- Focal Loss: arXiv 1708.02002
-- pytorch-grad-cam: https://github.com/jacobgil/pytorch-grad-cam
 
 ---
 
